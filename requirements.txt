@@ -1,0 +1,8 @@
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-groq>=0.2.0
+langchain-community==0.2.16
+langgraph>=0.2.0
+streamlit
+requests
+python-dotenv
